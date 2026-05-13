@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calix Reference Chatbot</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="insights-panel" aria-label="Calix reference overview">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">C</div>
+          <div>
+            <p class="eyebrow">Calix reference assistant</p>
+            <h1>Broadband platform chatbot</h1>
+          </div>
+        </div>
+
+        <div class="network-visual" aria-hidden="true">
+          <svg viewBox="0 0 560 360" role="img">
+            <defs>
+              <linearGradient id="fiberLine" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#19a7a8" />
+                <stop offset="52%" stop-color="#4f6fd8" />
+                <stop offset="100%" stop-color="#d95f4f" />
+              </linearGradient>
+            </defs>
+            <path class="ring" d="M85 245 C160 90, 400 70, 485 205" />
+            <path class="ring ring-two" d="M90 145 C180 250, 360 275, 500 115" />
+            <path class="fiber" d="M74 258 C170 150, 245 248, 320 168 S438 112, 505 204" />
+            <circle cx="76" cy="258" r="22" />
+            <circle cx="189" cy="176" r="15" />
+            <circle cx="321" cy="168" r="29" />
+            <circle cx="435" cy="128" r="17" />
+            <circle cx="505" cy="204" r="24" />
+            <rect x="246" y="230" width="74" height="54" rx="8" />
+            <rect x="336" y="225" width="88" height="68" rx="8" />
+            <path class="pulse" d="M283 229 L283 193 L321 193" />
+            <path class="pulse" d="M380 224 L380 176 L435 176 L435 145" />
+          </svg>
+        </div>
+
+        <div class="focus-grid">
+          <article>
+            <span>01</span>
+            <strong>Calix One</strong>
+            <p>End-to-end broadband platform for service providers.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <strong>Cloud & AI</strong>
+            <p>Agent Workforce Cloud for marketing, support, operations, and subscriber workflows.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <strong>Subscriber services</strong>
+            <p>Managed experiences such as SmartLife, CommandIQ, and Wi-Fi services.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <strong>Access systems</strong>
+            <p>Intelligent Access, premises systems, and network performance tools.</p>
+          </article>
+        </div>
+
+        <div class="source-strip">
+          <a href="https://www.calix.com/" target="_blank" rel="noreferrer">calix.com</a>
+          <a href="https://www.calix.com/products/platform.html" target="_blank" rel="noreferrer">Calix One</a>
+          <a href="https://www.calix.com/products/platform/cloud.html" target="_blank" rel="noreferrer">Agent Workforce Cloud</a>
+        </div>
+      </section>
+
+      <section class="chat-panel" aria-label="Chatbot">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Live demo</p>
+            <h2>Ask about Calix products and services</h2>
+          </div>
+          <div class="status-pill">
+            <span></span>
+            Ready
+          </div>
+        </header>
+
+        <div class="suggestions" aria-label="Suggested questions">
+          <button type="button" data-prompt="What does Calix provide for broadband service providers?">Overview</button>
+          <button type="button" data-prompt="Explain Calix One and Agent Workforce Cloud.">Calix One</button>
+          <button type="button" data-prompt="How can Calix help with support operations?">Support</button>
+          <button type="button" data-prompt="What products help subscribers manage home Wi-Fi?">Subscriber Wi-Fi</button>
+          <button type="button" data-prompt="Who are Calix competitors and alternatives?">Competitors</button>
+          <button type="button" data-prompt="What partnerships are relevant to Calix?">Partners</button>
+          <button type="button" data-prompt="How should I estimate Calix platform costs?">Costing</button>
+        </div>
+
+        <div id="chatLog" class="chat-log" aria-live="polite"></div>
+
+        <form id="chatForm" class="composer">
+          <label class="sr-only" for="messageInput">Message</label>
+          <textarea
+            id="messageInput"
+            rows="1"
+            placeholder="Ask about Calix platform, cloud, access, services, or subscriber experience"
+            autocomplete="off"
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+
+        <footer class="chat-footer">
+          <button type="button" id="clearChat">Clear</button>
+          <button type="button" id="exportChat">Export transcript</button>
+          <span>Independent demo based on public Calix information.</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
